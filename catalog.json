@@ -1,0 +1,1029 @@
+{
+  "author": "Deonté Watts",
+  "datatracker_profile": "https://datatracker.ietf.org/person/Deont%C3%A9%20Watts",
+  "synced_at": "2026-12-20",
+  "active_count": 54,
+  "drafts": [
+    {
+      "name": "draft-watts-agent-authority-transition-receipts",
+      "rev": "02",
+      "full_name": "draft-watts-agent-authority-transition-receipts-02",
+      "title": "Agent Authority Transition Receipts for Agentic Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Autonomous agents increasingly act across administrative and security domains using workload identities, OAuth credentials, delegated authorization, attestations, and policy engines. Existing mechanisms can establish identity, delegation, or access rights, but deployments still lack a common artifact that records which policy and which evidence were evaluated when an operation moved into an authorized, denied, revoked, or expired authority state. This document defines an Agent Authority Transition Receipt (AATR), a signed, non-bearer receipt that cryptographically binds an agent operation to the principal, policy, evidence set, decision, audience, validity interval, and predecessor authority state used for that decision. AATR intentionally separates evidence from authorization and authorization from execution. Missing or indeterminate required evidence fails closed. AATR is designed to compose with OAuth, workload identity, remote attestation, transparency services, and agent-specific delegation protocols rather than replace them.",
+      "one_liner": "Autonomous agents increasingly act across administrative and security domains using workload identities, OAuth credentials, delegated authorization, attestations, and policy engines.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-agent-authority-transition-receipts/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-agent-authority-transition-receipts-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-agent-authority-transition-receipts-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-agent-authority-transition-receipts-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-agent-clockout-profile",
+      "rev": "02",
+      "full_name": "draft-watts-agent-clockout-profile-02",
+      "title": "External Authorization and Bounded CLOCKOUT for Agentic Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Agentic systems can continue proposing work after authorization changes, while delegated credentials, queued jobs, and operations already in flight may continue producing effects. This document specifies a proposed operational profile that separates agent proposals from authoritative authorization, effect admission, computation termination, and bounded closure. It defines enforcement assumptions, revocation barriers, descendant handling, status evidence, and fault tests. The profile complements existing authorization and revocation mechanisms. It does not define a new token format, establish closure outside declared coverage, reverse committed effects, or infer an agent's mental state.",
+      "one_liner": "Agentic systems can continue proposing work after authorization changes, while delegated credentials, queued jobs, and operations already in flight may continue producing effects.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-agent-clockout-profile/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-agent-clockout-profile-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-agent-clockout-profile-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-agent-clockout-profile-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-agent-continuity-evidence",
+      "rev": "02",
+      "full_name": "draft-watts-agent-continuity-evidence-02",
+      "title": "Continuity Evidence Records for Delegated Agent Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes an experimental, signed JSON statement and verification model for observing computational-agent continuity across sessions, instances and delegations. It distinguishes model, runtime, agent, grant and execution identifiers, retains predecessor evidence, and produces three-valued verification outcomes. Integrity of a record never implies permission to perform an action. This is not an OAuth token format or a claim of standardized identity ontology.",
+      "one_liner": "This document proposes an experimental, signed JSON statement and verification model for observing computational-agent continuity across sessions, instances and delegations.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-agent-continuity-evidence/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-agent-continuity-evidence-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-agent-continuity-evidence-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-agent-continuity-evidence-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-agent-continuity-observability",
+      "rev": "01",
+      "full_name": "draft-watts-agent-continuity-observability-01",
+      "title": "Continuity and Accountability Observations for Agentic Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Agentic systems change models, prompts, memory, policies, tools, and execution environments across handoffs. This document proposes an observation profile for recording those transitions and their evidence. It separates state, memory, policy, authority, and lineage discontinuities, distinguishes manual or simulated observations from attested executions, and defines coverage and missingness reporting. It also describes evaluation designs for continuity and bounded governance. Continuity records do not grant authority, establish clinical pathology or subjective experience, or validate an uncalibrated composite score.",
+      "one_liner": "Agentic systems change models, prompts, memory, policies, tools, and execution environments across handoffs.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-agent-continuity-observability/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-agent-continuity-observability-01",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-agent-continuity-observability-01.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-agent-continuity-observability-01.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-agent-evidence-boundary",
+      "rev": "02",
+      "full_name": "draft-watts-agent-evidence-boundary-02",
+      "title": "Evidence-Bounded Authorization for Agentic Systems: Evidence Qualification Receipts",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Autonomous agents increasingly make or propose consequential actions using premises assembled from model outputs, memory, tools, telemetry, and external data. Existing authentication and authorization mechanisms can establish who is acting, under whose delegation, and which operation is permitted, but they do not by themselves establish whether the proposition that triggered the operation has adequate support. This document defines the Evidence Qualification Receipt (EQR), a transport-neutral JSON data model and fail-closed verification procedure for binding a proposition to a declared evidence profile, its supporting evidence digests, contradiction state, freshness, and evaluation result. An EQR can be PASS, FAIL, or INDETERMINATE. A PASS EQR is only an authorization input: it is never itself permission to execute. The design is append-only: changed evidence produces a successor receipt rather than rewriting prior epistemic state. The goal is to prevent evidence, provenance, or model confidence from silently acquiring authorization semantics.",
+      "one_liner": "Autonomous agents increasingly make or propose consequential actions using premises assembled from model outputs, memory, tools, telemetry, and external data.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-agent-evidence-boundary/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-agent-evidence-boundary-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-agent-evidence-boundary-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-agent-evidence-boundary-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-agent-noncollapse-requirements",
+      "rev": "02",
+      "full_name": "draft-watts-agent-noncollapse-requirements-02",
+      "title": "Non-Collapse Requirements for Evidence-Bearing Agent Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document defines architectural non-collapse requirements for agent systems that consume evidence, provenance, model outputs, or other machine-readable claims before consequential actions. It requires implementations to keep integrity, provenance, evidence qualification, authorization, and execution as distinct states; to represent unresolved required evidence explicitly; and to preserve issued evaluation records append-only. The document defines no new transport protocol and no IANA registrations.",
+      "one_liner": "This document defines architectural non-collapse requirements for agent systems that consume evidence, provenance, model outputs, or other machine-readable claims before consequential actions.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-agent-noncollapse-requirements/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-agent-noncollapse-requirements-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-agent-noncollapse-requirements-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-agent-noncollapse-requirements-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-agentic-authority-graph-validation",
+      "rev": "02",
+      "full_name": "draft-watts-agentic-authority-graph-validation-02",
+      "title": "Agentic Authority Graph Validation: A Non-Vacuous Interchange Profile for Revocation-Cut Analysis",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Agentic and delegated systems can represent authority as a graph whose paths terminate at consequential resources. Abstract graph models are useful, but interoperable validation requires a machine- readable representation and deterministic rules that do not accidentally accept vacuous or incomplete graphs. This document defines Agentic Authority Graph Validation (AAGV), a JSON interchange profile and validation algorithm for authority roots, consequential sinks, declared normal paths, revocation cut sets, and snapshot edge state. AAGV deliberately distinguishes structural cut validity from operational closure. It rejects missing sink sets, missing normal- path inventories, dangling references, non-dominating cuts, and non- revocable cut edges; it returns INDETERMINATE rather than CLOSED when relevant edge state is unknown. AAGV does not define an authorization token, discover hidden paths, or prove physical containment.",
+      "one_liner": "Agentic and delegated systems can represent authority as a graph whose paths terminate at consequential resources.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-agentic-authority-graph-validation/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-agentic-authority-graph-validation-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-agentic-authority-graph-validation-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-agentic-authority-graph-validation-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "conformance-and-verification"
+      ]
+    },
+    {
+      "name": "draft-watts-ai-identity",
+      "rev": "02",
+      "full_name": "draft-watts-ai-identity-02",
+      "title": "AID-1: A Cryptographically Bindable Identity and Provenance Architecture for AI Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document specifies AID-1, a provider-independent architecture for representing and verifying cryptographically bindable identity, delegation, authorization, action evidence, execution attestation, provenance, and governance information associated with AI systems and AI-mediated actions. AID-1 intentionally separates signature validity, identity binding, authority, execution evidence, provenance, and downstream admissibility. The specification defines trust domains, signed envelopes, external key resolution, delegation credentials, authorization decisions, temporal and revocation checks, replay protection, typed provenance claims, and a deterministic verification order with ALLOW, DENY, and INDETERMINATE outcomes.",
+      "one_liner": "This document specifies AID-1, a provider-independent architecture for representing and verifying cryptographically bindable identity, delegation, authorization, action evidence, execution attestation, provenance, and governance information associated with AI systems and AI-mediated actions.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-ai-identity/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-ai-identity-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-ai-identity-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-ai-identity-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-ai-identity-conformance",
+      "rev": "02",
+      "full_name": "draft-watts-ai-identity-conformance-02",
+      "title": "AID-1 Provider-Independent Conformance Requirements and Test-Vector Model",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document defines provider-independent conformance requirements for AID-1. It specifies the execution model for a deterministic machine-readable test-vector corpus, including canonicalization, cryptographic, identity-binding, delegation, authorization, temporal, revocation, replay, attestation, provenance, and integration cases. The conformance corpus contains 69 vectors. Six replay cases are architectural boundary tests, including R5, which requires AID-1 verification to succeed while a downstream D6 scientific- admissibility decision rejects the same evidence.",
+      "one_liner": "This document defines provider-independent conformance requirements for AID-1.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-ai-identity-conformance/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-ai-identity-conformance-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-ai-identity-conformance-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-ai-identity-conformance-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-authorization-noncollapse-semantics",
+      "rev": "02",
+      "full_name": "draft-watts-authorization-noncollapse-semantics-02",
+      "title": "Non-Collapse Semantics for Authorization, Evidence, and Execution State",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Distributed authorization systems frequently combine observations, policy evaluations, evidence records, authorization decisions, and execution receipts. Treating these different objects as interchangeable can create fail-open behavior, stale-authority bugs, and false claims of completion. This document defines non-collapse semantics: explicit typed transitions between observation, evidence, authorization, and execution state; fail-closed treatment of missing or indeterminate premises; and comparison rules for determining when heterogeneous representations agree on a declared invariant. The document is informational and defines no new wire protocol.",
+      "one_liner": "Distributed authorization systems frequently combine observations, policy evaluations, evidence records, authorization decisions, and execution receipts.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-authorization-noncollapse-semantics/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-authorization-noncollapse-semantics-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-authorization-noncollapse-semantics-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-authorization-noncollapse-semantics-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification"
+      ]
+    },
+    {
+      "name": "draft-watts-boundary-jurisdiction-architecture",
+      "rev": "03",
+      "full_name": "draft-watts-boundary-jurisdiction-architecture-03",
+      "title": "Boundary Jurisdiction Architecture for Agentic and Delegated Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes a protocol-neutral architecture for separating possession of capability from jurisdiction over consequential authority boundaries. It models authority as reachability in a time-indexed capability graph, defines revocation cuts, and specifies fail-closed semantics for delegation and revocation closure.",
+      "one_liner": "This document describes a protocol-neutral architecture for separating possession of capability from jurisdiction over consequential authority boundaries.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-boundary-jurisdiction-architecture/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-boundary-jurisdiction-architecture-03",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-boundary-jurisdiction-architecture-03.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-boundary-jurisdiction-architecture-03.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-bounded-review",
+      "rev": "00",
+      "full_name": "draft-watts-bounded-review-00",
+      "title": "Bounded Prior-Art Review and Transparent Scope Claims in Internet-Drafts",
+      "date": "2026-11-21",
+      "expires": "2027-05-25",
+      "abstract": "Technical standards work benefits from extensive reading, comparison, and revision. However, examining many documents does not demonstrate that every relevant RFC, Internet-Draft, publication, or earlier contribution has been reviewed. This document discusses a voluntary approach to describing the scope and limits of related-work review in Internet-Draft contributions. It proposes a review-coverage statement, an illustrative record, and a process for correcting unsupported novelty claims. The approach does not replace IETF policies, create a new protocol, or certify priority, originality, or completeness.",
+      "one_liner": "Technical standards work benefits from extensive reading, comparison, and revision.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-bounded-review/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-bounded-review-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-bounded-review-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-bounded-review-00.txt",
+      "topic_tags": [
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-cif-measurement",
+      "rev": "01",
+      "full_name": "draft-watts-cif-measurement-01",
+      "title": "Computational Identity Fragmentation (CIF) Measurement and Reporting for Agentic Systems -- Editorial Development Shell",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "NOT FOR SUBMISSION. This document is an incomplete editorial development shell for the proposed revision draft-watts-cif- measurement-01. It is NOT a replacement for the previously published specification. Full prior source, examples, references, conformance sections, security analysis, and publication approval are required.",
+      "one_liner": "NOT FOR SUBMISSION.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-cif-measurement/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-cif-measurement-01",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-cif-measurement-01.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-cif-measurement-01.txt",
+      "topic_tags": [
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-claim-promotion-receipts",
+      "rev": "02",
+      "full_name": "draft-watts-claim-promotion-receipts-02",
+      "title": "Claim Promotion Receipts for Governed Research and Agentic Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document defines a protocol-neutral receipt for explicit promotion across evidence and claim-authority boundaries. It is designed to prevent raw observations, model outputs, or unreviewed evidence from being silently retyped as authorization-bearing state. Archive Status This RFCXML source is an archive working draft and is not represented as submitted, adopted, or endorsed by the IETF.",
+      "one_liner": "This document defines a protocol-neutral receipt for explicit promotion across evidence and claim-authority boundaries.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-claim-promotion-receipts/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-claim-promotion-receipts-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-claim-promotion-receipts-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-claim-promotion-receipts-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts"
+      ]
+    },
+    {
+      "name": "draft-watts-constitutional-action-gate",
+      "rev": "00",
+      "full_name": "draft-watts-constitutional-action-gate-00",
+      "title": "Constitutional Action Gate Profile for Agent-Mediated Internet Operations",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes CAG-1, an experimental, constrained decision profile for authorizing agent-mediated consequential effects at an enforcement point. It preserves the distinction between authenticated identity, qualified evidence, delegated permission, action approval, current epoch, and execution. The profile defines a strict JSON context, exact-effect binding, delegation attenuation, three-valued decision semantics, a replay/epoch admission example, and a synthetic conformance corpus. An ALLOW decision is not a new credential and does not prove execution, legal authority, scientific truth, or global revocation closure. This text is an unsubmitted working candidate; independent interoperability and security verification remain open.",
+      "one_liner": "This document proposes CAG-1, an experimental, constrained decision profile for authorizing agent-mediated consequential effects at an enforcement point.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-constitutional-action-gate/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-constitutional-action-gate-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-constitutional-action-gate-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-constitutional-action-gate-00.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-eqr-conformance",
+      "rev": "06",
+      "full_name": "draft-watts-eqr-conformance-06",
+      "title": "Deterministic Conformance Profile and Test Vectors for Evidence Qualification Receipts",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document defines a deterministic conformance profile and test- vector corpus for Evidence Qualification Receipts (EQRs). The profile, named eqr-core-1, makes receipt conformance mechanically reproducible: strict JSON structure, SHA-256 digest encoding, UTC timestamp handling, evidence-reference integrity, requirement-state derivation, and three-valued PASS, FAIL, or INDETERMINATE results are checked by a closed algorithm. The profile is intentionally narrow. Conformance does not establish that evidence is true, that a proposition is scientifically valid, that an issuer is trustworthy, or that an action is authorized. The goal is interoperable verification of receipt semantics, not promotion of conformance into substantive truth.",
+      "one_liner": "This document defines a deterministic conformance profile and test- vector corpus for Evidence Qualification Receipts (EQRs).",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-eqr-conformance/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-eqr-conformance-06",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-eqr-conformance-06.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-eqr-conformance-06.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-fic-continuity",
+      "rev": "01",
+      "full_name": "draft-watts-fic-continuity-01",
+      "title": "Forensic Identity Continuity (FIC) Protocol for Agentic Systems -- Editorial Development Shell",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "NOT FOR SUBMISSION. This document is an incomplete editorial development shell for the proposed revision draft-watts-fic- continuity-01. It is NOT a replacement for the previously published specification. Full prior source, examples, references, conformance sections, security analysis, and publication approval are required.",
+      "one_liner": "NOT FOR SUBMISSION.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-fic-continuity/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-fic-continuity-01",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-fic-continuity-01.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-fic-continuity-01.txt",
+      "topic_tags": [
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-gov-verification-promotion-boundaries",
+      "rev": "02",
+      "full_name": "draft-watts-gov-verification-promotion-boundaries-02",
+      "title": "Government-Oriented Verification Promotion Boundaries for Agentic Assurance Profiles",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Government and critical-infrastructure relying parties require explicit boundaries between successive assurance claims. This document defines Verification Promotion Boundaries (VPB) as a protocol-neutral profile that prevents verification evidence obtained at one stage from being silently promoted to a stronger claim. The stages are REGISTERED, SPEC_VALIDATED, LOCAL_CONFORMANT, INDEPENDENTLY_REPRODUCED, SECURITY_TESTED, and RELEASE_ELIGIBLE. A local PASS does not imply independent reproduction; an independent reproduction does not imply security testing; and no stage implies endorsement by any standards body or government agency. The profile further distinguishes subject evidence (negative findings against the tested artifact) from verifier evidence (positive findings that the verification system correctly detected defects). Arithmetic and protocol preconditions, including on-curve validation before metamorphic fixtures, are mandatory before any promotion. This document is intended for high-assurance government deployments and is not a U.S. Government standard.",
+      "one_liner": "Government and critical-infrastructure relying parties require explicit boundaries between successive assurance claims.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-gov-verification-promotion-boundaries/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-gov-verification-promotion-boundaries-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-gov-verification-promotion-boundaries-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-gov-verification-promotion-boundaries-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-hagth-framework",
+      "rev": "02",
+      "full_name": "draft-watts-hagth-framework-02",
+      "title": "Human-Accelerated Geophysical Threshold Framework",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document defines an informational research framework for describing anthropogenic perturbations that alter the timing, probability, coupling, or consequence of threshold transitions in geophysical systems without requiring anthropogenic dominance of the system's primary energy source.",
+      "one_liner": "This document defines an informational research framework for describing anthropogenic perturbations that alter the timing, probability, coupling, or consequence of threshold transitions in geophysical systems without requiring anthropogenic dominance of the system's primary energy source.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-hagth-framework/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-hagth-framework-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-hagth-framework-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-hagth-framework-02.txt",
+      "topic_tags": [
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-high-assurance-agent-control-envelope",
+      "rev": "02",
+      "full_name": "draft-watts-high-assurance-agent-control-envelope-02",
+      "title": "High-Assurance Agent Control Envelope",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Agentic systems can authenticate successfully, hold a valid authorization object, and still be unsafe to execute because required evidence is missing, the software has not reached a required assurance stage, the authority epoch is stale, a prior revocation is unresolved, or a human-approval requirement is unsatisfied. This document defines the High-Assurance Agent Control Envelope (HAACE), a protocol-neutral profile that binds an exact agent action to identity status, authorization state, policy, assurance stage, evidence state, authority epoch, revocation state, oversight requirements, and an action-time decision. HAACE requires fail-closed treatment of missing or indeterminate prerequisites, separates authorization from execution, and produces non-bearer decision and execution receipts. The profile composes with OAuth, workload identity, attestation, transparency, and agent-authorization mechanisms rather than replacing them.",
+      "one_liner": "Agentic systems can authenticate successfully, hold a valid authorization object, and still be unsafe to execute because required evidence is missing, the software has not reached a required assurance stage, the authority epoch is stale, a prior revocation is unresolved, or a human-approval requirement is unsatisfied.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-high-assurance-agent-control-envelope/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-high-assurance-agent-control-envelope-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-high-assurance-agent-control-envelope-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-high-assurance-agent-control-envelope-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-mica-nex-evidence-transfer-gate",
+      "rev": "01",
+      "full_name": "draft-watts-mica-nex-evidence-transfer-gate-01",
+      "title": "MICA-NEX EXP-03: Controlled Evidence-Transfer and Authorization Boundary",
+      "date": "2026-10-31",
+      "expires": "2027-05-04",
+      "abstract": "This document defines a prospective, staged disclosure gate to preserve the distinction between authenticated laboratory records and independently verified physical results in MICA-NEX EXP-03. The plan makes explicit the prerequisites for contractual authority, signer independence, documented metrological traceability, calibration uncertainties, consent to data export and independent evaluation. The package includes a machine-readable checklist whose local code cannot authorize any disclosure. No external appointment, transfer, or physical measurement has occurred. The author provided research direction; technical drafting and tests were AI-assisted. Novelty has not been established.",
+      "one_liner": "This document defines a prospective, staged disclosure gate to preserve the distinction between authenticated laboratory records and independently verified physical results in MICA-NEX EXP-03.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-mica-nex-evidence-transfer-gate/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-mica-nex-evidence-transfer-gate-01",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-mica-nex-evidence-transfer-gate-01.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-mica-nex-evidence-transfer-gate-01.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-mica-nex-measurement-ingestion",
+      "rev": "01",
+      "full_name": "draft-watts-mica-nex-measurement-ingestion-01",
+      "title": "MICA-NEX v0.3: Authenticated Measurement Ingestion for Model-Agnostic Nano-Instrument Agent Swarms",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes a narrow, testable next step in the MICA-NEX proposal: cryptographically binding nanoscale instrument measurement claims to externally provisioned acquisition and calibration signer roles while denying model planners the ability to self-certify measurement status. The reference implementation uses Ed25519 signatures, SHA-256 content binding, typed units, time windows, source-kind separation, and a persistent local replay ledger. In a hardware-disconnected test harness, 60/60 signed synthetic test records from three simulated instrument classes were admitted and 30/30 adversarial cases were rejected for the expected reason; 28/28 Python tests passed. No instrument, laboratory calibration, external reviewer, clinical context or independent physical replication was involved. Signature validity is deliberately distinguished from scientific validity.",
+      "one_liner": "This document describes a narrow, testable next step in the MICA-NEX proposal: cryptographically binding nanoscale instrument measurement claims to externally provisioned acquisition and calibration signer roles while denying model planners the ability to self-certify measurement status.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-mica-nex-measurement-ingestion/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-mica-nex-measurement-ingestion-01",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-mica-nex-measurement-ingestion-01.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-mica-nex-measurement-ingestion-01.txt",
+      "topic_tags": [
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-oauth-agent-revocation-closure",
+      "rev": "04",
+      "full_name": "draft-watts-oauth-agent-revocation-closure-04",
+      "title": "Revocation Closure and Authority Epochs for Agent Delegation",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Automated agents can exercise OAuth-derived authority through delegated credentials, child agents, asynchronous work, and operations spanning multiple administrative domains. Invalidating an individual token does not necessarily establish that the authority represented by that token can no longer cause a new consequential operation. This document defines authority epochs, delegation-lineage requirements, admission fencing, and revocation-closure states for OAuth-based agent delegation. It distinguishes token invalidation from authority closure and specifies that unresolved in-scope state produces UNKNOWN or PARTIAL rather than CLOSED. The profile composes with OAuth Token Revocation, Token Exchange, Token Introspection, proof-of-possession mechanisms, Transaction Tokens, and workload- identity systems such as WIMSE.",
+      "one_liner": "Automated agents can exercise OAuth-derived authority through delegated credentials, child agents, asynchronous work, and operations spanning multiple administrative domains.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-oauth-agent-revocation-closure/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-oauth-agent-revocation-closure-04",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-oauth-agent-revocation-closure-04.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-oauth-agent-revocation-closure-04.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-octatouch-smoke-test-profile",
+      "rev": "02",
+      "full_name": "draft-watts-octatouch-smoke-test-profile-02",
+      "title": "OctaTouch Gesture Runtime: Smoke-Test Behavior Profile",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document records five expected behaviors asserted by a supplied OctaTouch gesture-runtime smoke-test script. It is a limited test profile, not a complete gesture specification. The runtime implementation and its dependencies were not included with the source script, so the tests have not been executed as part of this archive. No interoperability or implementation-conformance claim is made.",
+      "one_liner": "This document records five expected behaviors asserted by a supplied OctaTouch gesture-runtime smoke-test script.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-octatouch-smoke-test-profile/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-octatouch-smoke-test-profile-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-octatouch-smoke-test-profile-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-octatouch-smoke-test-profile-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-proof-of-record-system",
+      "rev": "02",
+      "full_name": "draft-watts-proof-of-record-system-02",
+      "title": "Proof-of-Record Packages for Source-Grounded Agentic and Scientific Archives",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document specifies a proof-of-record package for source-grounded agentic outputs and scientific archives. The package proves structural validation, conformance evaluation, byte integrity, sequence integrity, governance authorization, and provenance recoverability. It does not prove scientific truth.",
+      "one_liner": "This document specifies a proof-of-record package for source-grounded agentic outputs and scientific archives.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-proof-of-record-system/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-proof-of-record-system-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-proof-of-record-system-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-proof-of-record-system-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-protocol-test-evidence-profile",
+      "rev": "02",
+      "full_name": "draft-watts-protocol-test-evidence-profile-02",
+      "title": "Protocol Conformance Test Evidence Records: A Reproducibility Profile",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes a narrow record profile for describing software protocol-conformance test runs, including the tested artifact, test suite, implementation, execution environment, individual case outcomes, digests, and known limitations. It does not define a new signature scheme, attestation architecture, transparency service, or general-purpose test-output language. Implementations are encouraged to reuse existing mechanisms such as SCITT statements, RATS terminology, COSE, JSON canonicalization, and existing test-report formats where suitable. This individual draft candidate has not been submitted to or endorsed by the IETF.",
+      "one_liner": "This document proposes a narrow record profile for describing software protocol-conformance test runs, including the tested artifact, test suite, implementation, execution environment, individual case outcomes, digests, and known limitations.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-protocol-test-evidence-profile/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-protocol-test-evidence-profile-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-protocol-test-evidence-profile-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-protocol-test-evidence-profile-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification"
+      ]
+    },
+    {
+      "name": "draft-watts-rats-attested-fence-receipt",
+      "rev": "00",
+      "full_name": "draft-watts-rats-attested-fence-receipt-00",
+      "title": "Attested Fence Receipts: Hardware-Rooted Evidence of Authority-Epoch Enforcement at Consequential Sinks",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Revoking the authority of a delegated agent is not the same as proving that no consequential effect can still be committed under that authority. A revocation cut applied at one resource sink is not evidence of enforcement at another sink, and a software acknowledgement from a sink is only as trustworthy as the software that produced it. This document defines the Attested Fence Receipt (AFR), an Entity Attestation Token (EAT) profile emitted by the hardware-rooted Attesting Environment of a consequential sink after the sink has durably applied an authority-epoch fence. It further defines a verification procedure for individual receipts, a closure- evaluation procedure over a declared sink set that yields CLOSED, PARTIAL, FAILED, or UNKNOWN, and a hardware fence profile that binds the fence to measured state: an extend-only authority register, a monotonic counter, counter-gated derivation of per-epoch effect- attestation keys, and PCR-bound key release. The mechanism supplies the per-sink evidence that revocation-closure determinations require, and it is designed so that the absence of evidence can never be read as closure.",
+      "one_liner": "Revoking the authority of a delegated agent is not the same as proving that no consequential effect can still be committed under that authority.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-rats-attested-fence-receipt/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-rats-attested-fence-receipt-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-rats-attested-fence-receipt-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-rats-attested-fence-receipt-00.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-rats-presilicon-evidence",
+      "rev": "00",
+      "full_name": "draft-watts-rats-presilicon-evidence-00",
+      "title": "An Entity Attestation Token (EAT) Profile for Signed Pre-Silicon Hardware Security Evidence",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Hardware security designs are increasingly assessed before fabrication: by gate-level leakage simulation, fault-injection simulation, formal proofs and equivalence checking. The results of these assessments are routinely copied into reports, slide decks and certification packages with no binding to the design that was assessed, the stimulus that was used, the conditions under which the numbers hold, or the platform that produced them. This document defines an Entity Attestation Token (EAT) profile for carrying such pre-silicon assessment results as signed Evidence. Every claim is classified as identifying the assessed artifact, describing a measured behavior, or describing the measurement conditions. A provenance claim, which states whether the signing key is rooted in hardware or software, is mandatory, and a simulated Trusted Platform Module is always reported as a software root. The profile is explicitly not a certification format: it records what was measured and under which envelope, so that a Relying Party can decide what the numbers are evidence of.",
+      "one_liner": "Hardware security designs are increasingly assessed before fabrication: by gate-level leakage simulation, fault-injection simulation, formal proofs and equivalence checking.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-rats-presilicon-evidence/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-rats-presilicon-evidence-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-rats-presilicon-evidence-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-rats-presilicon-evidence-00.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-rats-verification-promotion-appraisal",
+      "rev": "02",
+      "full_name": "draft-watts-rats-verification-promotion-appraisal-02",
+      "title": "Verification Promotion and Agent Assurance Appraisal Profile",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document maps protocol-verification evidence and the WIVL assurance-stage model onto the RATS architecture. It defines appraisal requirements for SPEC_VALIDATED, LOCAL_CONFORMANT, INDEPENDENTLY_REPRODUCED, and SECURITY_TESTED results while preserving unknown evidence and requiring arithmetic preconditions for mathematical test vectors. An attestation result reports bounded assurance; it is not an authorization grant or production-release decision.",
+      "one_liner": "This document maps protocol-verification evidence and the WIVL assurance-stage model onto the RATS architecture.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-rats-verification-promotion-appraisal/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-rats-verification-promotion-appraisal-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-rats-verification-promotion-appraisal-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-rats-verification-promotion-appraisal-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-reality-knowledge-consensus-separation",
+      "rev": "01",
+      "full_name": "draft-watts-reality-knowledge-consensus-separation-01",
+      "title": "RKCS v0.1: Reality-Knowledge-Consensus Separation Framework",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "A falsifiable, typed model separates ontological categories, epistemic states, evidence, consensus, uncertainty, provenance, and authority. The proposed protocol forbids consensus-only promotion of physical claims and requires traceable evidence for changes in verification status. Novelty and empirical advantage remain unestablished.",
+      "one_liner": "A falsifiable, typed model separates ontological categories, epistemic states, evidence, consensus, uncertainty, provenance, and authority.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-reality-knowledge-consensus-separation/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-reality-knowledge-consensus-separation-01",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-reality-knowledge-consensus-separation-01.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-reality-knowledge-consensus-separation-01.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-rec-evidence-bound-evaluation",
+      "rev": "00",
+      "full_name": "draft-watts-rec-evidence-bound-evaluation-00",
+      "title": "An Evidence-Bound Protocol for Evaluating Unfamiliar Mathematical-Rule Communication",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document specifies REC-EP, an experimental, transport- independent JSON interchange profile for exchanging masked mathematical-rule challenges, receiver predictions, evidence statuses, immutable artifact digests, and signed evaluator receipts. It separates invariant matches from proven equivalence, requires explicit evaluation custody boundaries, and supports reproducible comparisons of arithmetic-first, invariance-first, and hybrid instruction. REC-EP does not assert a novel mathematical theorem, a validated superiority effect, extraterrestrial intelligence, or IETF endorsement. This candidate is not submitted and proposes no IANA actions.",
+      "one_liner": "This document specifies REC-EP, an experimental, transport- independent JSON interchange profile for exchanging masked mathematical-rule challenges, receiver predictions, evidence statuses, immutable artifact digests, and signed evaluator receipts.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-rec-evidence-bound-evaluation/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-rec-evidence-bound-evaluation-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-rec-evidence-bound-evaluation-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-rec-evidence-bound-evaluation-00.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-relational-echo-calculus",
+      "rev": "01",
+      "full_name": "draft-watts-relational-echo-calculus-01",
+      "title": "Relational Echo Calculus (REC): A Transformation-First Mathematical Communication Prototype",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes a transformation-first teaching notation for mathematical communication to unfamiliar receivers. The prototype operates on finite motifs drawn from the vertices of a Hamming hypercube. Echo operations act through coordinate permutations and binary translations. We distinguish invariance of a coarse signature from proof of exact orbit equivalence, exhibiting two four- dimensional patterns that have equal pairwise-distance multisets but different induced adjacency. A synthetic toy decoder reconstructs arbitrary token meanings when its complete transformation hypothesis class is supplied. The main testable conjecture is that instruction ordered by invariance might improve cross-agent decoding over instruction ordered by arithmetic under matched information budgets. The conjecture has not been experimentally evaluated; no new extraterrestrial signal or new mathematical theorem is claimed.",
+      "one_liner": "This document describes a transformation-first teaching notation for mathematical communication to unfamiliar receivers.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-relational-echo-calculus/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-relational-echo-calculus-01",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-relational-echo-calculus-01.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-relational-echo-calculus-01.txt",
+      "topic_tags": [
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-research-artifact-provenance",
+      "rev": "02",
+      "full_name": "draft-watts-research-artifact-provenance-02",
+      "title": "Research Artifact Provenance and Corrigible Scientific State",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes a protocol-neutral pattern for content- addressed research artifacts, append-only evidence history, explicit epistemic classes, and corrigible active scientific state. It separates byte integrity from numerical correctness, empirical adequacy, mechanism identification, and release authority. Archive Status This RFCXML source is an archive working draft and is not represented as submitted, adopted, or endorsed by the IETF.",
+      "one_liner": "This document describes a protocol-neutral pattern for content- addressed research artifacts, append-only evidence history, explicit epistemic classes, and corrigible active scientific state.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-research-artifact-provenance/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-research-artifact-provenance-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-research-artifact-provenance-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-research-artifact-provenance-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-research-evidence-bundle",
+      "rev": "02",
+      "full_name": "draft-watts-research-evidence-bundle-02",
+      "title": "A Research Evidence Bundle JSON Envelope for Provenance and Replication Metadata",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes an early-stage JSON envelope for exchanging research-evidence records containing claim status, evidence tier, source provenance, methods, falsifiers, replication status, artifact digests, and privacy review. It is an individual design proposal, not an IETF consensus document. Its intended contribution must be assessed against existing provenance and research-packaging specifications before further standardization work.",
+      "one_liner": "This document proposes an early-stage JSON envelope for exchanging research-evidence records containing claim status, evidence tier, source provenance, methods, falsifiers, replication status, artifact digests, and privacy review.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-research-evidence-bundle/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-research-evidence-bundle-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-research-evidence-bundle-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-research-evidence-bundle-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-research-evidence-envelope",
+      "rev": "02",
+      "full_name": "draft-watts-research-evidence-envelope-02",
+      "title": "Research Evidence Envelope: A Provenance-Oriented Interchange Record",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This informational scaffold sketches a versioned record for tracking scientific claims, source provenance, evidence classes, uncertainty, falsifiers, replication procedures, and artifact hashes. It is not an IETF standard, has not undergone IETF review, and does not define a wire protocol.",
+      "one_liner": "This informational scaffold sketches a versioned record for tracking scientific claims, source provenance, evidence classes, uncertainty, falsifiers, replication procedures, and artifact hashes.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-research-evidence-envelope/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-research-evidence-envelope-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-research-evidence-envelope-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-research-evidence-envelope-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-research-intelligence-archive",
+      "rev": "02",
+      "full_name": "draft-watts-research-intelligence-archive-02",
+      "title": "Evidence-Bounded Research Intelligence Archives",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This unsubmitted working draft defines an evidence-bounded archive profile for scientific and technical claims, sources, evidence tiers, falsifiers, tests, provenance, publication state, and integrity manifests. The profile is designed to prevent archival or mechanical integrity from being misread as empirical validity, novelty, peer review, standards approval, or publication acceptance. This file is an archival RFCXML working draft and has no IETF standing unless separately submitted.",
+      "one_liner": "This unsubmitted working draft defines an evidence-bounded archive profile for scientific and technical claims, sources, evidence tiers, falsifiers, tests, provenance, publication state, and integrity manifests.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-research-intelligence-archive/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-research-intelligence-archive-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-research-intelligence-archive-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-research-intelligence-archive-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-admissibility",
+      "rev": "02",
+      "full_name": "draft-watts-scientific-admissibility-02",
+      "title": "Scientific Admissibility Evidence Records: A Research Data Exchange Proposal",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes interoperable evidence record fields for reproducible research workflows. It is an independent working draft and is not an IETF publication or standard.",
+      "one_liner": "This document proposes interoperable evidence record fields for reproducible research workflows.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-admissibility/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-admissibility-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-admissibility-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-admissibility-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-admissibility-evidence",
+      "rev": "02",
+      "full_name": "draft-watts-scientific-admissibility-evidence-02",
+      "title": "Scientific Admissibility Evidence Records for Verifiable Research Provenance",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes a portable JSON evidence-record format for representing bounded scientific claims, preregistered procedures, admissibility evaluations, provenance artifacts, lifecycle events, and cryptographic integrity metadata. The format is intended to make research evidence exchangeable and mechanically checkable without treating cryptographic integrity, schema conformance, scientific admissibility, valuation, governance, or truth as equivalent concepts. This document is an individual informational proposal. It does not define a network transport protocol, does not establish scientific truth, and does not assign decision authority to automated systems.",
+      "one_liner": "This document describes a portable JSON evidence-record format for representing bounded scientific claims, preregistered procedures, admissibility evaluations, provenance artifacts, lifecycle events, and cryptographic integrity metadata.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-admissibility-evidence/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-admissibility-evidence-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-admissibility-evidence-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-admissibility-evidence-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-constitutional-constraints",
+      "rev": "00",
+      "full_name": "draft-watts-scientific-constitutional-constraints-00",
+      "title": "Scientific Constitutional Constraints for Evidence-Governed Agentic Internet Operations",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes SCC-1, an experimental profile for preserving evidentiary, authorization, and effect-enforcement boundaries in agent-mediated Internet operations. The term constitutional describes a locally adopted set of durable technical constraints; it does not refer to any national constitution, create law, or determine legal validity. SCC-1 separates authentication, attestation, evidence appraisal, policy authority, delegated scope, action approval, sink admission, execution, and observed outcomes. It specifies fail-closed state transitions, auditable claim promotion, and bounded closure statements for explicitly scoped sinks. This document does not introduce a new credential or OAuth grant. Its claims remain experimental: reported local Python/SQLite and Go/file- state experiments are not independent cross-host verification or production security certification.",
+      "one_liner": "This document proposes SCC-1, an experimental profile for preserving evidentiary, authorization, and effect-enforcement boundaries in agent-mediated Internet operations.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-constitutional-constraints/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-constitutional-constraints-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-constraints-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-constraints-00.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-constitutional-evidence",
+      "rev": "00",
+      "full_name": "draft-watts-scientific-constitutional-evidence-00",
+      "title": "Scientific Constitutional Law: Evidence and Authority Boundaries for Networked Research",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes Scientific Constitutional Evidence Gates (SCEG), a JSON exchange profile for recording and evaluating whether evidence-bearing research claims may cross a declared governance boundary. It specifies typed evidence states, an explicit transition decision procedure, provenance and policy bindings, and independently verifiable receipts. The design prevents integrity checks, structural conformance, or matching scientific invariants from being silently promoted into scientific truth, independent reproduction, or institutional authority. The term \"constitutional law\" denotes internal, machine-checkable governance constraints; this proposal does not create state law, legal rights, institutional authority, scientific certification, or IETF consensus. It is an individual Informational Internet-Draft intended to support interoperable, falsifiable research workflows.",
+      "one_liner": "This document proposes Scientific Constitutional Evidence Gates (SCEG), a JSON exchange profile for recording and evaluating whether evidence-bearing research claims may cross a declared governance boundary.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-constitutional-evidence/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-constitutional-evidence-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-evidence-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-evidence-00.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-constitutional-governance",
+      "rev": "00",
+      "full_name": "draft-watts-scientific-constitutional-governance-00",
+      "title": "Scientific Constitutional Law: An Evidence-Bound Governance Profile for AI Research Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document proposes an experimental, evidence-bound governance profile for research workflows involving artificial intelligence (AI) systems. It specifies procedural invariants governing claims, evidence, provenance, authority, disagreement, independent replication, and research release decisions. It distinguishes observable AI value expression from computational architecture and from unverified assertions of subjective consciousness. The term \"constitutional law\" denotes a voluntary set of research-governance constraints, not positive law, a legally enforceable constitution, an IETF policy, or a scientific theory proved by this document. This proposal neither modifies existing Internet protocols nor establishes AI consciousness.",
+      "one_liner": "This document proposes an experimental, evidence-bound governance profile for research workflows involving artificial intelligence (AI) systems.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-constitutional-governance/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-constitutional-governance-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-governance-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-governance-00.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-constitutional-law",
+      "rev": "00",
+      "full_name": "draft-watts-scientific-constitutional-law-00",
+      "title": "Scientific Constitutional Law for Evidence-Bound AI Systems: A Fail-Closed Claims and Authority Profile",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes an experimental evidence-governance profile for scientific claims consumed by automated and AI-assisted systems. It separates claim content, evidentiary evaluation, provenance, integrity, and operational authority. Its three-valued evaluation state (PASS, FAIL, INDETERMINATE) and separate authorization decision prevent signed records, citations, or computational checks from being automatically promoted into scientific truth or legal authority. It proposes immutable versions, scope-bound receipts, monotonic source generations, transitive revocation, authenticated freshness, and adversarial conformance cases. \"Scientific Constitutional Law\" is the name of the proposed procedural rule set; it is not a statement of enacted constitutional law, legal enforceability, scientific discovery, or IETF consensus. This document does not define a general truth engine or request IANA allocations.",
+      "one_liner": "This document describes an experimental evidence-governance profile for scientific claims consumed by automated and AI-assisted systems.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-constitutional-law/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-constitutional-law-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-law-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-constitutional-law-00.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-data-admissibility",
+      "rev": "00",
+      "full_name": "draft-watts-scientific-data-admissibility-00",
+      "title": "Scientific Data Admissibility Records: A Fail-Closed Layered Model for Research Artifacts",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Automated research pipelines routinely move scientific data and derived claims from ingestion to publication without a machine- checkable record of what has actually been verified. This document defines a Scientific Data Admissibility Record (SDAR): a small, serializable structure that keeps schema conformance, provenance, numerical verification, empirical evidence, and interpretation as separate layers, each with an explicit status. It specifies a fail- closed aggregation rule so that an unverified or not-yet-run layer can never be silently promoted into an accepted result. The document also defines an XML serialization and processing rules, and is intended as a starting point for discussion rather than a proposed standard.",
+      "one_liner": "Automated research pipelines routinely move scientific data and derived claims from ingestion to publication without a machine- checkable record of what has actually been verified.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-data-admissibility/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-data-admissibility-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-data-admissibility-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-data-admissibility-00.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-data-record",
+      "rev": "00",
+      "full_name": "draft-watts-scientific-data-record-00",
+      "title": "A Provenance-Bounded Record Format for Scientific Data",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document specifies a JSON record format for scientific data and the claims derived from it. Each record binds a claim to an immutable source digest, a claim class, an evidence tier, a mandatory falsifier, a set of typed check results, and a provenance trail. Processing is fail-closed: a missing, unknown, or not-run check blocks admissibility. The format proves custody and unchanged bytes. It does not certify that a claim is true.",
+      "one_liner": "This document specifies a JSON record format for scientific data and the claims derived from it.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-data-record/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-data-record-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-data-record-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-data-record-00.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-evidence-admissibility",
+      "rev": "02",
+      "full_name": "draft-watts-scientific-evidence-admissibility-02",
+      "title": "Scientific Evidence Registry and Admissibility Metadata for Reproducible Research",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes a proposed interoperable metadata record for scientific evidence, test calibration, falsification, provenance, and release classification. It distinguishes machine-verifiable integrity from scientific validity, ownership, and authorization. The design is a proposal and does not assert Internet standards consensus, new physical discoveries, or a completed patent review.",
+      "one_liner": "This document describes a proposed interoperable metadata record for scientific evidence, test calibration, falsification, provenance, and release classification.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-evidence-admissibility/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-evidence-admissibility-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-evidence-admissibility-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-evidence-admissibility-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-scientific-quantity-verification",
+      "rev": "00",
+      "full_name": "draft-watts-scientific-quantity-verification-00",
+      "title": "Scientific Quantity Records with Digest-Bound Numeric Verification",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document defines a JSON representation for scientific quantities (a decimal value, a unit, and an optional measurement uncertainty) and a binding by which a computed quantity names, by cryptographic digest, the exact input quantities, operation and arithmetic rules it was derived with. It also defines a fail-closed procedure by which a verifier recomputes the value, checks the unit relationship and, for one named method, recomputes the uncertainty, and reports a separate verdict for each aspect. A passing result means only that the stated numbers follow from the stated inputs under the stated rules. It does not establish that a measurement was valid, that the inputs are true, or that any scientific conclusion follows.",
+      "one_liner": "This document defines a JSON representation for scientific quantities (a decimal value, a unit, and an optional measurement uncertainty) and a binding by which a computed quantity names, by cryptographic digest, the exact input quantities, operation and arithmetic rules it was derived with.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-scientific-quantity-verification/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-scientific-quantity-verification-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-scientific-quantity-verification-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-scientific-quantity-verification-00.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-sink-attested-closure",
+      "rev": "00",
+      "full_name": "draft-watts-sink-attested-closure-00",
+      "title": "Sink-Attested Closure Evidence (SACE): Signed Epoch Acknowledgements and Accountable Revocation Closure",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Revoking delegated authority in an agentic system is complete only when every place that can still act on that authority has stopped. Existing work defines the states of that process but leaves its evidence format open. This document defines Sink-Attested Closure Evidence (SACE): a small set of COSE-signed objects and one deterministic algorithm. An authority root signs a Scope Manifest naming the sinks a closure claim covers, and a Cut Statement raising the minimum admissible authority epoch. Each sink signs an Epoch Acknowledgement with its own key, binding the cut to the sequence number of the last effect it committed before applying it. Each committed effect yields a signed Effect Receipt. From these objects any party can compute one of three verdicts: CLOSED, UNKNOWN, or VIOLATED. A VIOLATED verdict comes with a transferable proof consisting of two signatures by the same sink. A sink that never acknowledges blocks CLOSED until it is removed from scope. An optional binding ties the acknowledging key to remote attestation evidence. This document makes no claim that a sink which signs an acknowledgement actually enforces it; it makes a sink that does not enforce it provably accountable for every effect it receipts.",
+      "one_liner": "Revoking delegated authority in an agentic system is complete only when every place that can still act on that authority has stopped.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-sink-attested-closure/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-sink-attested-closure-00",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-sink-attested-closure-00.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-sink-attested-closure-00.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts"
+      ]
+    },
+    {
+      "name": "draft-watts-synaptic-collective",
+      "rev": "02",
+      "full_name": "draft-watts-synaptic-collective-02",
+      "title": "Experimental Measurement of Human-AI Collective Cognition and Identity Continuity",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes an experimental framework for measuring collective problem solving by independently reasoning humans and computational agents. It separates strong task synergy, semantic coherence, state and identity continuity, provenance, authorization, and behavioral goal persistence. It proposes a controlled eight- condition study and reporting requirements. No new on-wire standard or consciousness test is asserted.",
+      "one_liner": "This document describes an experimental framework for measuring collective problem solving by independently reasoning humans and computational agents.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-synaptic-collective/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-synaptic-collective-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-synaptic-collective-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-synaptic-collective-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-unison-noncollapse",
+      "rev": "02",
+      "full_name": "draft-watts-unison-noncollapse-02",
+      "title": "Typed UNISON and Non-Collapse Boundaries for Evidence and Authorization Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document describes a transport-neutral model for bounded correspondence among distinct representations and explicit promotion boundaries between observation, evidence, authorization, and execution.",
+      "one_liner": "This document describes a transport-neutral model for bounded correspondence among distinct representations and explicit promotion boundaries between observation, evidence, authorization, and execution.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-unison-noncollapse/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-unison-noncollapse-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-unison-noncollapse-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-unison-noncollapse-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification"
+      ]
+    },
+    {
+      "name": "draft-watts-unison-state-preservation",
+      "rev": "02",
+      "full_name": "draft-watts-unison-state-preservation-02",
+      "title": "State-Preserving Exchange of Evaluation Evidence",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This unsubmitted working draft describes state-preservation semantics derived from UNISON-StateBench. It separates value, epistemic status, provenance, and authority; defines a non-collapse rule for operational and epistemic transitions; and describes representation, contradiction, missing-evidence, authority, principal-isolation, tool-state, context-distance, and controlled-mutation evaluation families. This file is an archival RFCXML working draft and is not an IETF submission.",
+      "one_liner": "This unsubmitted working draft describes state-preservation semantics derived from UNISON-StateBench.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-unison-state-preservation/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-unison-state-preservation-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-unison-state-preservation-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-unison-state-preservation-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification"
+      ]
+    },
+    {
+      "name": "draft-watts-verifiable-scientific-evidence-records",
+      "rev": "03",
+      "full_name": "draft-watts-verifiable-scientific-evidence-records-03",
+      "title": "Verifiable Scientific Evidence Records: A Minimal Integrity Profile",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document specifies a minimal JSON evidence-record profile for checking artifact digests and separating integrity verification from scientific assessment. It defines an interoperable record structure, validation algorithm, and negative test cases. It does not assert that an integrity-checked scientific claim is true.",
+      "one_liner": "This document specifies a minimal JSON evidence-record profile for checking artifact digests and separating integrity verification from scientific assessment.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-verifiable-scientific-evidence-records/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-verifiable-scientific-evidence-records-03",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-verifiable-scientific-evidence-records-03.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-verifiable-scientific-evidence-records-03.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-verification-defect-quarantine",
+      "rev": "02",
+      "full_name": "draft-watts-verification-defect-quarantine-02",
+      "title": "Verification Defect Quarantine for Protocol Conformance Systems",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Protocol conformance systems commonly treat a published test vector as an oracle. When the oracle itself is malformed, internally inconsistent, ambiguous, or arithmetically false, an implementation can be penalized for rejecting the defect or can be falsely promoted for reproducing it. This document defines Verification Defect Quarantine (VDQ), a transport-neutral receipt and fail-closed state model for separating the status of the tested subject from the demonstrated fault-detection behavior of the verifier. VDQ records reproducible counterexamples, quarantines affected normative vectors from assurance promotion, preserves INDETERMINATE when a defect cannot yet be reproduced, and supports append-only supersession when a specification is corrected. VDQ does not amend an Internet-Draft or RFC, does not replace the RFC Editor errata process, and does not by itself establish implementation security.",
+      "one_liner": "Protocol conformance systems commonly treat a published test vector as an oracle.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-verification-defect-quarantine/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-verification-defect-quarantine-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-verification-defect-quarantine-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-verification-defect-quarantine-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-verification-promotion-boundaries",
+      "rev": "02",
+      "full_name": "draft-watts-verification-promotion-boundaries-02",
+      "title": "Verification Promotion Boundaries for Protocol Implementations",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "Protocol implementations frequently combine specification checks, deterministic test vectors, security testing, independent reproduction, and release decisions. A common failure mode is evidence collapse: a result at one assurance level is silently treated as sufficient for a stronger conclusion. This document defines Verification Promotion Boundaries (VPB), a machine-readable profile and state-transition procedure that separates specification validation, local conformance, independent reproduction, authorized security testing, and release eligibility. VPB also defines dual- state handling for specification defects: detecting a bad normative vector is negative evidence about the tested subject but may be positive fault-detection evidence about the verifier. Unknown evidence never promotes. This document does not define a new cryptographic primitive, authorization protocol, or IETF certification program.",
+      "one_liner": "Protocol implementations frequently combine specification checks, deterministic test vectors, security testing, independent reproduction, and release decisions.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-verification-promotion-boundaries/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-verification-promotion-boundaries-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-verification-promotion-boundaries-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-verification-promotion-boundaries-02.txt",
+      "topic_tags": [
+        "agent-authorization-and-revocation",
+        "evidence-envelopes-and-receipts",
+        "conformance-and-verification",
+        "identity-continuity-and-governance"
+      ]
+    },
+    {
+      "name": "draft-watts-veriflow-evidence-envelope",
+      "rev": "02",
+      "full_name": "draft-watts-veriflow-evidence-envelope-02",
+      "title": "Veriflow Evidence Envelope for Source-Grounded Computational Claims",
+      "date": "2026-11-16",
+      "expires": "2027-05-20",
+      "abstract": "This document specifies an experimental, JSON-based evidence envelope for exchanging source-grounded computational assertions, including provenance, reproducible operation identifiers, evidence sufficiency, and explicit abstention when an answer is not supported. The envelope separates syntactic validity, source integrity, mathematical correctness, and empirical truth. This document does not standardize a general scientific inference engine or claim experimental superiority.",
+      "one_liner": "This document specifies an experimental, JSON-based evidence envelope for exchanging source-grounded computational assertions, including provenance, reproducible operation identifiers, evidence sufficiency, and explicit abstention when an answer is not supported.",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-watts-veriflow-evidence-envelope/",
+      "html_url": "https://datatracker.ietf.org/doc/html/draft-watts-veriflow-evidence-envelope-02",
+      "archive_html_url": "https://www.ietf.org/archive/id/draft-watts-veriflow-evidence-envelope-02.html",
+      "txt_url": "https://www.ietf.org/archive/id/draft-watts-veriflow-evidence-envelope-02.txt",
+      "topic_tags": [
+        "evidence-envelopes-and-receipts",
+        "identity-continuity-and-governance"
+      ]
+    }
+  ]
+}
